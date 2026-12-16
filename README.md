@@ -95,3 +95,8 @@ jobs:
 
 [github-actions-badge]: https://github.com/devblackops/github-action-psscriptanalyzer/workflows/CI/badge.svg
 [github-actions-build]: https://github.com/devblackops/github-action-psscriptanalyzer/actions
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — protect PowerShell you distribute to customers (PR checks before shipping protected modules).
+
